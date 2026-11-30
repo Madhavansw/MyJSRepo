@@ -41,3 +41,13 @@ console.log("This is movieList starting!");
    console.log(`Movie:${movie} index: ${index} array: ${arr}`);
  })
 
+ /*
+ This is regarding map method which is avilable in jaavascript array and it will retun new array 
+ */
+  console.log("This is movie array length is get started!");
+ const _mapArr = movies.map((movie,index, arr) => {
+   return movie.length >= 10;
+ })
+  console.log(`_mapArr length: ${_mapArr.length}`);
+
+
