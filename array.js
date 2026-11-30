@@ -31,4 +31,13 @@ const _res_movie = _arr_movie.map((movie, index, arr) => {
 })
 console.log(_res_movie);
 
+const movies = ["Baahubali", "RRR", "Pushpa", "Pushpa 2", "Magadheera", "Arjun Reddy", "Ala Vaikunthapurramuloo", "Rangasthalam", "Eega", "Jersey", "Athadu", "Pokiri", "Salaar", "Devara", "Kalki 2898 AD", "Mirchi", "Businessman", "Okkadu", "Fidaa", "Sita Ramam"];
+/*
+This is forEach methos which is avaible for array method and it doesn't return nothing and it will loop each and every element in array!
+
+*/
+console.log("This is movieList starting!");
+ movies.forEach((movie,index, arr) => {
+   console.log(`Movie:${movie} index: ${index} array: ${arr}`);
+ })
 
